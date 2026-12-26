@@ -65,10 +65,6 @@ ByteTrack can reconnect short gaps and the app retains a missing track for 0.8 s
 
 The demo flags individual frames and continues displaying estimates. In production I would track the fraction of blurry samples over time, mark sustained failures as unreliable and suspend automatic attendance updates. I would alert maintenance and resume after several clear samples.
 
-## Interview explanation
-
-“I built a local video pipeline that checks who is visible inside a room. YOLO detects people and body joints, and ByteTrack follows each person between frames. I compare each track's position with a doorway line to record entries and exits. I use knee angles for sitting and OpenCV for motion, blur and brightness. The main limitation is that IDs can change when someone disappears, so unique entries are estimates.”
-
 ## GitHub
 
 Create an empty CampusVision repository. In the project folder run the commands below after replacing YOUR_USERNAME. Skip git remote add if origin already exists. Keep video files, weights and the virtual environment out of Git.
